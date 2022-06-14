@@ -37,4 +37,63 @@
     * `<sys/types> <sys/stat.h> <fcntl.h>` utilizzata per System Call input
     * `<stdlib.h>` utilizzata per malloc 
 
+ ## Funzioni
+ Diseguito verrano elencate le funzione divisi per i relativi file dove sono implementate.
+   ### `config.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/config.c))
+ ``` c    
+ // permette di gestire la configurazione con parametro aggiuntivo
  
+int configurazioneParametri( char *filepath, char **opzione);
+
+
+//permette di gestire la configurazione di default, ovvero senza opzioni
+
+int configurazioneDefault(char *pathFile);
+```
+### `opzioni.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/opzioni.c))
+ ``` c  
+ // permette di gestire la configurazione con parametro aggiuntivo
+char *opzioneC(char *pathfile);
+
+// gestisce l'opzione -o, quindi stampera il nome del proprietario 
+char *opzioneO(char *pathfile);
+
+// gestisce l'opzione -d, quindi stampera la data dell'ultima modifica;
+char *opzioneD(char *pathfile);
+
+//gestisce l'opzione -l, quindi stampera il numero di righe;
+char *opzioneL(char *pathfile);
+
+// gestisce l'opzione -s, quindi stampera  la dimensione del file;
+char *opzioneS(char *pathfile);
+
+// gestisce l'opzione -p, quindi stampera  i permessi del file;
+char *opzioneP(char *pathfile);
+
+// gestisce l'opzione  -r crea un report con tutti i dettagli  su un nuovo file chiamato report.txt
+int opzioneR(char *pathfile);
+```
+### `utility.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.c))
+ ``` c  
+
+// determina la dimensione del file in byte
+int dimensioneFile(char *pathFile);
+
+// determina il numero di righe
+int numeroRighe(char *pathFile);
+
+// determina il nome del proprietario
+char *nomeProprietario(char *pathFile);
+
+// permette di detreminare il numero dei caratteri del file
+int numeroCaratteri(char *pathFile);
+
+// retituisce i permessi del file
+char *permessi(char *pathFile);
+
+// determina l'ultima modifica fatta
+time_t dataUltimaModifica(char *pathFile);
+
+//determina se il percorso è corretto, ovvero verifica se il file esiste o meno
+int checkPath(char *pathFile);
+```
