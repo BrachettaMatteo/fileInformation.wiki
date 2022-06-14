@@ -4,7 +4,21 @@ Progetto realizzato per il corso di laboratorio sistemi operativi dell'universit
 **Componenti del gruppo:**
 * Brachetta Matteo brachetta.matteo@studenti.unicam.it
 * Maiellaro Giuseppe maiellaro.giuseppe@studenti.unicam.it
+## Descrizione
+Il programma dato un percorso di un file in input, esamina il file e restituisce il seguente output:
+``` bash
 
+                FILEINFORMATION 
+
+PATHFILE: /LabSO/So2022/fileInformation/FileXTest/prova1.txt 
+NUMERO CARATTERI: 88 
+NOME PROPRIETARIO: user 
+NUMERO RIGHE: 7 
+DIMENSIONE FILE: 88  bytes
+DATA ULTIMA MODIFICA:10/6/2022 15:00 
+PERMESSI: WRITE READ  
+```
+può essere eseguito anche accompagnato con uno dei parametri parametri [[elenco parametri](Opzioni)]
 ## Esecuzione 
 Il progetto implementa il file cmake utile per compilare il progetto, eseguire i comandi sotto elencati
 
