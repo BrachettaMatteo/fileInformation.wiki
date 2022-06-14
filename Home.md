@@ -19,7 +19,11 @@ DATA ULTIMA MODIFICA:10/6/2022 15:00
 PERMESSI: WRITE READ  
 ```
 può essere eseguito anche accompagnato con uno dei parametri parametri [[elenco parametri](#Opzioni)]
+
+Funzione report: con l'opzione -r è possibile creare un report, ovvero un file di testo chiamato report.txt, con l'inserimento di tutte i dati ricavati.
+
 ## Esecuzione 
+
 Il progetto implementa il file cmake utile per compilare il progetto, eseguire i comandi sotto elencati
 
 ### Preparazione
