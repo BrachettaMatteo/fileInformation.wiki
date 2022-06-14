@@ -1,4 +1,3 @@
-# Progetto
 ## Struttura
  il progetto è diviso nella seguente struttura:
 * `library`  conterrà tutti i `file.h` del progetto
