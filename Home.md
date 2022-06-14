@@ -4,3 +4,32 @@ Progetto realizzato per il corso di laboratorio sistemi operativi dell'universit
 **Componenti del gruppo:**
 * Brachetta Matteo brachetta.matteo@studenti.unicam.it
 * Maiellaro Giuseppe maiellaro.giuseppe@studenti.unicam.it
+
+## Esecuzione 
+Il progetto implementa il file cmake utile per compilare il progetto, eseguire i comandi sotto elencati
+
+### Preparazione
+[Posizione di partenza `./So2022`]
+``` bash
+cd fileInformation/
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
+### Esecuzione
+[Posizione attuale `./So2022/fileInformation/build`]
+``` bash
+./fileInformation  [option]... [filepath]...
+```
+### Opzioni
+``` bash
+./fileInformation [option]... [filepath]...
+```
+- `-c` restituisce il numero di caratteri;
+- `-o` restituisce il nome del proprietario;
+- `-d` restituisce la data dell'ultima modifica;
+- `-l` restituisce il numero di righe;
+- `-s` restituisce la dimensione del file;
+- `-p` restituisce i permessi del file;
+- `-r` crea un report con tutti i dettagli  su un nuovo file chiamato report.txt
