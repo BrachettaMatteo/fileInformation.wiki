@@ -38,8 +38,9 @@
     * `<stdlib.h>` utilizzata per malloc 
 
  ## Funzioni
- Diseguito verrano elencate le funzione divisi per i relativi file dove sono implementate.
-   ### `config.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/config.c))
+ Di seguito verrano elencate le funzione divisi per i relativi file dove sono implementate.
+   ### `config.c` 
+[Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/config.c)
  ``` c    
  // permette di gestire la configurazione con parametro aggiuntivo
  
@@ -50,7 +51,8 @@ int configurazioneParametri( char *filepath, char **opzione);
 
 int configurazioneDefault(char *pathFile);
 ```
-### `opzioni.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/opzioni.c))
+### `opzioni.c`
+ [Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/opzioni.c)
  ``` c  
  // permette di gestire la configurazione con parametro aggiuntivo
 char *opzioneC(char *pathfile);
@@ -73,7 +75,8 @@ char *opzioneP(char *pathfile);
 // gestisce l'opzione  -r crea un report con tutti i dettagli  su un nuovo file chiamato report.txt
 int opzioneR(char *pathfile);
 ```
-### `utility.c` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.c))
+### `utility.c` 
+[Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.c)
  ``` c  
 
 // determina la dimensione del file in byte
