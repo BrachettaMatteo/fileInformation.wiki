@@ -12,8 +12,8 @@
   * `utility.c`
 * `FileXTest` conterrà dei file di pova per vedere il funzionamento del progetto
 ## Librerie
- per il progetto sono state utilizzate librerie esterne nel dettaglio:
-* `opzioni.h`
+ per il progetto sono state utilizzate librerie esterne e dichiarate delle macro nel dettaglio:
+* `opzioni.h` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/opzioni.h))
   * **Macro** (vengono utilizzate per dichiarare le varie opzioni ovvero: `[-c ; -o ; -d ; -l ; -s ; -p ; -r]`)
     * `NUMERO_CARATTERI 'c' `
     * `PROPRIETARIO 'o'`
@@ -24,7 +24,7 @@
     * `REPORT 'r'`
     * `INTESTAZIONE_REPORT " \t  !--REPORT  FILE--!\n" ` (utilizzata per creare il report)
   * `"utility.h"` (per utilizzare le funzioni)
- * `"utility.h"`
+ * `"utility.h"` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.h))
     * **Macro** 
       * `MAX_SIZE_FILEPATH 200` dimensione massima che il filepath puo raggiungere
       * `MAX_BUFFER 10000` dimensione massima che il buffer puo raggiungere
@@ -34,8 +34,7 @@
     * `<string.h>` utilizzata per operazioni con le stringhe
     * `<errno.h>` utilizzata per gestire i messaggi di errore
     * `<pwd.h>` utilizzata per determinare il nome del proprietario del file 
-
-
-
+    * `<sys/types> <sys/stat.h> <fcntl.h>` utilizzata per System Call input
+    * `<stdlib.h>` utilizzata per malloc 
 
  
