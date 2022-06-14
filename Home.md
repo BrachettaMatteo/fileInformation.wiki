@@ -18,7 +18,7 @@ DIMENSIONE FILE: 88  bytes
 DATA ULTIMA MODIFICA:10/6/2022 15:00 
 PERMESSI: WRITE READ  
 ```
-può essere eseguito anche accompagnato con uno dei parametri parametri [[elenco parametri](# Opzioni)]
+può essere eseguito anche accompagnato con uno dei parametri parametri [[elenco parametri](#Opzioni)]
 ## Esecuzione 
 Il progetto implementa il file cmake utile per compilare il progetto, eseguire i comandi sotto elencati
 
