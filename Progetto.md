@@ -23,12 +23,15 @@
     * `PERMESSI 'p'`
     * `REPORT 'r'`
     * `INTESTAZIONE_REPORT " \t  !--REPORT  FILE--!\n" ` (utilizzata per creare il report)
+    * `MESSAGGIOAIUTO "\nLista comandi opzione\n\t-c restituisce il numero di caratteri; \n\t -o restituisce il nome del proprietario; \n\t -d restituisce la data dell'ultima modifica;\n -l restituisce il numero di righe;\n\t -s restituisce la dimensione del file;\n -p restituisce i permessi del file;\n\t -a analizza tutti i file di una cartella\n\t -r crea un report con tutti i dettagli su un nuovo\n\t -a crea un report con i dettagli di tutti i file contenenti nella cartella\n";`Messaggio di aiuto che viene lanciato quando l'utente sbaglia parametro.
+    * `MESSAGGIOERROREPERCOSOFILE "ERRORE inserire un percorso ad un file\n"`
   * `"utility.h"` (per utilizzare le funzioni)
  * `"utility.h"` ([vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.h))
     * **Macro** 
-      * `MAX_SIZE_FILEPATH 200` dimensione massima che il filepath puo raggiungere
+      * `MAX_DIM_FILEPATH 200` dimensione massima che il filepath puo raggiungere
       * `MAX_BUFFER 10000` dimensione massima che il buffer puo raggiungere
-      * `MAX_SIZE_PERMISSIONS 30` dimensione massima della stringa che conterrà il i permessi
+      * `MAX_SIZE_PERMISSIONS 30` dimensione massima della stringa che conterrà i permessi
+      * ` PERCORSOREPORTCARTELLA "./reportAnalisi.txt"` percorso report della cartella
     * `<stdio.h>` utilizzata per richiamare le funzioni principali (printf,ecc)
     * `<time.h>` utilizzata per creare data di creazione report e la data di ultima modifica.
     * `<string.h>` utilizzata per operazioni con le stringhe
