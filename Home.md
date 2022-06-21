@@ -27,16 +27,15 @@ Funzione report: con l'opzione -r è possibile creare un report, ovvero un file 
 Il progetto implementa il file cmake utile per compilare il progetto, eseguire i comandi sotto elencati
 
 ### Preparazione
-[Posizione di partenza `./So2022`]
+[Posizione di partenza `./fileInformation`]
 ``` bash
-cd fileInformation/
 mkdir build
 cd build
 cmake ..
 cmake --build .
 ```
 ### Esecuzione
-[Posizione attuale `./So2022/fileInformation/build`]
+[Posizione attuale `./fileInformation/build`]
 ``` bash
 ./fileInformation  [option]... [filepath]...
 ```
@@ -51,3 +50,4 @@ cmake --build .
 - `-s` restituisce la dimensione del file;
 - `-p` restituisce i permessi del file;
 - `-r` crea un report con tutti i dettagli  su un nuovo file chiamato report.txt
+- `-a` crea un report con i dettagli di tutti i file della cartella
