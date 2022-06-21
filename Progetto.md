@@ -48,12 +48,12 @@
  ``` c    
  // permette di gestire la configurazione con parametro aggiuntivo
  
-int configurazioneParametri( char *filepath, char **opzione);
+char* configurazioneParametri( char *filepath, char **opzione);
 
 
 //permette di gestire la configurazione di default, ovvero senza opzioni
 
-int configurazioneDefault(char *pathFile);
+char* configurazioneDefault(char *pathFile);
 ```
 ### `opzioni.c`
  [Vai al codice](https://github.com/BrachettaMatteo/fileInformation/blob/main/src/opzioni.c)
