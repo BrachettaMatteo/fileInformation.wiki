@@ -44,7 +44,7 @@
  ## Funzioni
  Di seguito verrano elencate le funzione divisi per i relativi file dove sono implementate.
    ### `config.c` 
-[Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/config.c)
+[Vai al codice](https://github.com/BrachettaMatteo/fileInformation/blob/main/src/config.c)
  ``` c    
  // permette di gestire la configurazione con parametro aggiuntivo
  
@@ -56,7 +56,7 @@ int configurazioneParametri( char *filepath, char **opzione);
 int configurazioneDefault(char *pathFile);
 ```
 ### `opzioni.c`
- [Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/opzioni.c)
+ [Vai al codice](https://github.com/BrachettaMatteo/fileInformation/blob/main/src/opzioni.c)
  ``` c  
  // permette di gestire la configurazione con parametro aggiuntivo
 char *opzioneC(char *pathfile);
@@ -80,7 +80,7 @@ char *opzioneP(char *pathfile);
 int opzioneR(char *pathfile);
 ```
 ### `utility.c` 
-[Vai al codice](https://github.com/BrachettaMatteo/So2022/blob/main/fileInformation/library/utility.c)
+[Vai al codice](https://github.com/BrachettaMatteo/fileInformation/blob/main/src/utility.c)
  ``` c  
 
 // determina la dimensione del file in byte
