@@ -1,4 +1,4 @@
-# fileInformation
+
 Progetto realizzato per il corso di laboratorio sistemi operativi dell'università di camerino.
 
 **Componenti del gruppo:**
