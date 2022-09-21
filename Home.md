@@ -5,6 +5,9 @@ Progetto realizzato per il corso di laboratorio sistemi operativi dell'universit
 * Brachetta Matteo brachetta.matteo@studenti.unicam.it
 * Maiellaro Giuseppe maiellaro.giuseppe@studenti.unicam.it
 ## Descrizione
+
+**Presentazione progetto:** [vai alla presentazione](https://github.com/BrachettaMatteo/fileInformation/blob/main/doc/PresentazioneFileInformation.pdf)
+
 Il programma dato un percorso di un file in input, esamina il file e restituisce il seguente output:
 ``` bash
 
